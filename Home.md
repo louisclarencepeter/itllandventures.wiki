@@ -91,7 +91,6 @@ To be a leading real estate company recognized for our integrity, customer satis
 
 - **Ibra:** Chief Marketing Officer
 - **Tamim:** Chief Financial Officer
-- **Louis:** Chief Operations Officer
 ```
 
 ### Installation
